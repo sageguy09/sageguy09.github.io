@@ -248,7 +248,7 @@ src/
        github: "sageguy09",
        twitter: "sageguyvg",
        linkedin: "RyanSageATL",
-       instagram: "..." // TBD
+       instagram: "sageguy_"
      }
    };
    ```
@@ -281,8 +281,9 @@ Showcase for:
 - TouchOSC controllers
 - Resolume color picker
 - Visual/audio performance work
-- Screenshots, videos, interactive demos
-- Layout: Masonry grid or carousel
+- Embedded clips from X/Twitter (twitter.com/sageguyvg)
+- Link to Instagram highlights (@sageguy_)
+- Layout: Masonry grid or carousel with embedded media
 
 #### 4. **Micro Tech** (NEW)
 - Small projects and experiments
@@ -507,14 +508,14 @@ Showcase for:
 
 ---
 
-## Questions to Answer
+## Questions Answered
 
-1. **Instagram handle** for visual work portfolio?
-2. **Specific visual work** to showcase from TouchOSC/Resolume?
-3. **Priority order** for project embeddings?
-4. **Blog content** - migrate old posts or start fresh?
-5. **Custom domain** - keep ryansage.dev?
-6. **Analytics preference** - Vercel, Google, Plausible, or none?
+1. **Instagram handle** ✅ sageguy_
+2. **Specific visual work** ✅ Link to clips on X/Twitter and Instagram highlight folders
+3. **Priority order** for project embeddings - TBD
+4. **Blog content** - migrate old posts or start fresh? - TBD
+5. **Custom domain** - keep ryansage.dev? - TBD (likely yes)
+6. **Analytics preference** - Vercel, Google, Plausible, or none? - TBD
 
 ---
 
