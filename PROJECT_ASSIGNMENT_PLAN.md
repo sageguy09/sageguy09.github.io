@@ -62,13 +62,15 @@ PARALLEL: Project Analysis Sessions
 
 ### Social Media Links
 - **GitHub:** sageguy09
-- **Twitter/X:** sageguyvg
+- **Twitter/X (main):** sageguyvg
+- **X Visual Work:** sage_visual
 - **LinkedIn:** RyanSageATL
 - **Instagram:** ✅ **sageguy_**
 
 ### Visual Work Sources
-- **X/Twitter clips:** Embed from twitter.com/sageguyvg
+- **X/Twitter clips:** Embed from twitter.com/sage_visual and twitter.com/sageguyvg
 - **Instagram highlights:** Link to @sageguy_ highlight folders
+- **All visual work posted on X.com**
 - **TouchOSC/Resolume:** github.com/sageguy09/touchosc-resolume-color-pick
 
 ---
@@ -101,9 +103,9 @@ TECH STACK (ALREADY DECIDED):
 - Deployed to Vercel
 
 CONTENT TO INCLUDE:
-- Social links: GitHub (sageguy09), Twitter (sageguyvg), LinkedIn (RyanSageATL), Instagram (sageguy_)
-- Projects: Euchre500, 5-In-A-Row, Pintrecipe, Blackjack
-- Visual Work: Embed X/Twitter clips, link to IG highlights (@sageguy_)
+- Social links: GitHub (sageguy09), Twitter (sageguyvg), X Visual (sage_visual), LinkedIn (RyanSageATL), Instagram (sageguy_)
+- Projects: Euchre500, 5-In-A-Row, Pintrecipe (traditional web app), Blackjack
+- Visual Work: Embed X clips from sage_visual and sageguyvg, link to IG highlights (@sageguy_)
 - Micro Tech: TouchOSC/Resolume controllers and experiments
 
 SITE STRUCTURE:

@@ -195,26 +195,7 @@ Since this project "never worked," we need to:
 
 ### Modernization Roadmap
 
-#### If Blockchain/dApp:
-**Tech Stack:**
-- React 19 + TypeScript
-- Ethers.js or Viem (Ethereum interaction)
-- RainbowKit or ConnectKit (wallet connection)
-- Hardhat or Foundry (smart contract development)
-- IPFS (decentralized storage)
-- The Graph (indexing blockchain data)
-
-**Smart Contract (Solidity):**
-```solidity
-// RecipeNFT.sol
-contract RecipeNFT {
-  // NFT for recipe ownership
-  // Metadata stored on IPFS
-  // Royalties for recipe creators
-}
-```
-
-#### If Traditional Web App:
+#### Traditional Web App (CONFIRMED APPROACH):
 **Tech Stack:**
 - Next.js 15 + React 19
 - TypeScript
@@ -251,10 +232,10 @@ Tech preferences:
 ```
 
 ### Deployment
-- **Frontend:** Vercel
-- **Backend:** Serverless functions
-- **Smart Contracts:** (If dApp) Ethereum mainnet or Polygon
-- **Storage:** IPFS (recipes) + Cloudinary (images)
+- **Full-stack:** Vercel (Next.js with API routes)
+- **Database:** PostgreSQL (Vercel Postgres or Supabase)
+- **Storage:** Cloudinary (images)
+- **Search:** Algolia (optional)
 
 ---
 

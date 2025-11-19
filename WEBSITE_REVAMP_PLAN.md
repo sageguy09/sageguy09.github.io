@@ -29,10 +29,11 @@ This document outlines a comprehensive plan to revamp ryansage.dev from scratch 
   - Stack/Tech
 - **Social Links:**
   - GitHub: github.com/sageguy09
-  - Twitter: twitter.com/sageguyvg
+  - Twitter/X: twitter.com/sageguyvg (main)
+  - X Visual Work: twitter.com/sage_visual
   - LinkedIn: linkedin.com/in/RyanSageATL
   - Medium: medium.com/@ryansage09
-  - Instagram: (to be identified)
+  - Instagram: instagram.com/sageguy_
 
 ### Existing Projects to Integrate
 1. **Euchre500** - Card game tracking app (General Assembly Project 2)
@@ -247,6 +248,7 @@ src/
      socials: {
        github: "sageguy09",
        twitter: "sageguyvg",
+       twitterVisual: "sage_visual",
        linkedin: "RyanSageATL",
        instagram: "sageguy_"
      }
@@ -281,8 +283,9 @@ Showcase for:
 - TouchOSC controllers
 - Resolume color picker
 - Visual/audio performance work
-- Embedded clips from X/Twitter (twitter.com/sageguyvg)
+- Embedded clips from X (twitter.com/sage_visual and twitter.com/sageguyvg)
 - Link to Instagram highlights (@sageguy_)
+- All visual work posted on X.com
 - Layout: Masonry grid or carousel with embedded media
 
 #### 4. **Micro Tech** (NEW)
